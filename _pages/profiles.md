@@ -25,7 +25,7 @@ profiles:
     email: an5728@nyu.edu
     content: about_aniruddhanagarajan.md
     image: 
-    alumni: true
+    alumni: false
   - align: right
     name: Amara McCune
     position: Postdoc (PhD, UCSB Physics)
