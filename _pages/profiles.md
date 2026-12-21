@@ -20,6 +20,13 @@ profiles:
     info: "<p>Assistant Professor of Physics</p>"
     # more_info: "<p>Image description</p>"
   - align: right
+    name: Aniruddha Nagarajan
+    position: Postdoc
+    email: an5728@nyu.edu
+    content: about_aniruddhanagarajan.md
+    image: 
+    alumni: true
+  - align: right
     name: Amara McCune
     position: Postdoc (PhD, UCSB Physics)
     email: am15537@nyu.edu
